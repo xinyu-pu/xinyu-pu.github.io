@@ -49,7 +49,7 @@
         <div class="publication-links">
           <a class="button is-rounded paper-button" href="assets/paper.pdf" target="_blank" rel="noopener"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg></span><span>Paper</span></a>
           <a class="button is-rounded arxiv-button" href="https://arxiv.org/abs/2609.36755" target="_blank" rel="noopener"><span class="arxiv-mark" aria-hidden="true">χ</span><span>arXiv</span></a>
-          <span class="button is-rounded code-button" aria-label="Code coming soon"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/></svg></span><span>Code (coming soon)</span></span>
+          <a class="button is-rounded code-button" href="https://github.com/xinyu-pu/MoRe-Drag" target="_blank" rel="noopener"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/></svg></span><span>Code</span></a>
         </div>
       </div>
     </div>
@@ -66,7 +66,7 @@
       <div class="columns is-centered">
         <div class="column is-four-fifths">
           <h2 class="title is-3 has-text-centered">Abstract</h2>
-          <div class="content has-text-justified"><p>Modern image editors excel at semantic manipulation and visual synthesis, yet remain limited in precise spatial control, motivating the development of drag-based editing. However, existing drag-based methods often struggle to balance drag accuracy with natural, plausible, and intent-aligned generation. We propose <strong>MoRe-Drag</strong>, a motion-grounded drag-based editing method. Our key insight is to treat pixel-space warping as coarse motion evidence, and to inject this evidence into the generative sampling trajectory. Specifically, MoRe-Drag performs region-aware latent recomposition over refinement, inpainting, and anchor regions, coupled with stage-adaptive conditioning that progressively shifts from motion-grounded structure formation to semantic refinement. We further support an instruction-free interface by adapting the MLLM-based text encoder for drag-aware instruction inference. Experiments on DragBench-SR and DragBench-DR show that MoRe-Drag substantially improves drag precision over strong base editors and achieves superior drag accuracy among SOTA drag-based methods, while delivering strong semantic consistency and visually realistic results. Code and dataset will be publicly released.</p></div>
+          <div class="content has-text-justified"><p>Modern image editors excel at semantic manipulation and visual synthesis, yet remain limited in precise spatial control, motivating the development of drag-based editing. However, existing drag-based methods often struggle to balance drag accuracy with natural, plausible, and intent-aligned generation. We propose <strong>MoRe-Drag</strong>, a motion-grounded drag-based editing method. Our key insight is to treat pixel-space warping as coarse motion evidence, and to inject this evidence into the generative sampling trajectory. Specifically, MoRe-Drag performs region-aware latent recomposition over refinement, inpainting, and anchor regions, coupled with stage-adaptive conditioning that progressively shifts from motion-grounded structure formation to semantic refinement. We further support an instruction-free interface by adapting the MLLM-based text encoder for drag-aware instruction inference. Experiments on DragBench-SR and DragBench-DR show that MoRe-Drag substantially improves drag precision over strong base editors and achieves superior drag accuracy among SOTA drag-based methods, while delivering strong semantic consistency and visually realistic results. The code is publicly available on GitHub. The dataset will be publicly released.</p></div>
         </div>
       </div>
     </div>
@@ -110,15 +110,11 @@
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <div class="bibtex-header"><h2 class="title is-3">BibTeX</h2><button class="copy-bibtex-btn" id="copy-citation" type="button" aria-label="Copy BibTeX">Copy</button></div>
-      <pre><code id="bibtex-code">@inproceedings{pu2026more,
+      <pre><code id="bibtex-code">@article{pu2026moredrag,
   title={Drag as Evidence: Motion-Grounded Latent Recomposition for Drag-Based Editing},
   author={Xinyu Pu and Hongsong Wang and Jie Gui and Pan Zhou},
-  booktitle={Advances in Neural Information Processing Systems},
-  year={2026},
-  eprint={2609.36755},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2609.36755}
+  journal={arXiv preprint arXiv:2609.36755},
+  year={2026}
 }</code></pre>
       <p id="copy-status" role="status" aria-live="polite"></p>
     </div>

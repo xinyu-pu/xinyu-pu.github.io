@@ -12,7 +12,7 @@ Adapted directly from the GeoDrag page in this repository. Uses its Bulma layout
 - `assets/`: the supplied paper PDF and figures rendered from Figures 1, 3, and 6. Original labels and annotations are retained.
 - `static/css/`: the existing GeoDrag/Bulma styles.
 
-Quantitative results are transcribed from Table 1, including both base editors and their MoRe-Drag variants. Code and data are not yet linked; replace the “Code (coming soon)” status after public release. The citation omits unconfirmed proceedings volume, page numbers, and DOI.
+Quantitative results are transcribed from Table 1, including both base editors and their MoRe-Drag variants. The Code button links to [MoRe-Drag](https://github.com/xinyu-pu/MoRe-Drag), and the BibTeX matches the citation in the code repository’s README.
 
 For local preview, run `python3 -m http.server 8765` from the repository root, then open `http://localhost:8765/projects/more-drag/`.
 
