@@ -14,7 +14,7 @@
 <link id="site-favicon" rel="icon" href="assets/mark.svg?v=14" type="image/svg+xml" sizes="any">
 <link rel="preload" href="assets/fonts/outfit-001.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts/fonts.css?v=1">
-<link rel="stylesheet" href="styles.css?v=60">
+<link rel="stylesheet" href="styles.css?v=61">
 <script>(function(){var language='en',theme;try{language=localStorage.getItem('xinyu-language')==='zh'?'zh':'en';theme=localStorage.getItem('xinyu-theme')}catch(e){}document.documentElement.dataset.language=language;document.documentElement.lang=language==='zh'?'zh-CN':'en';document.documentElement.dataset.theme=theme==='light'||theme==='dark'?theme:(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
 <script src="site.js?v=25" defer>
 </script>
@@ -108,6 +108,12 @@
 </div>
 </div>
 <div class="news-list" role="region" aria-label="News: scroll for earlier updates / 动态：滚动查看更多" tabindex="0">
+<div class="news-item">
+<time datetime="2026-12">2026.12</time>
+<span class="news-category"><span lang="en">Research</span><span lang="zh-CN">研究</span></span>
+<p lang="en">🎉 Two of our papers have been accepted to <strong>ICLR 2027</strong>, including <a class="news-paper" href="https://openreview.net/forum?id=MJSfLMaLEu"><strong>Pace3D</strong></a> (first author)!</p>
+<p lang="zh-CN">🎉 我们的两篇论文被 <strong>ICLR 2027</strong> 录用，其中一篇是 <a class="news-paper" href="https://openreview.net/forum?id=MJSfLMaLEu"><strong>Pace3D</strong></a>（第一作者）！</p>
+</div>
 <div class="news-item">
 <time datetime="2026-10">2026.10</time>
 <span class="news-category"><span lang="en">Scholarship</span><span lang="zh-CN">奖学金</span></span>
@@ -291,11 +297,11 @@
 <div class="filters" role="group" aria-label="Publication filter / 论文筛选">
 <button data-filter="all" aria-pressed="true">
 <span lang="en">All work</span>
-<span lang="zh-CN">全部论文</span> <span class="filter-count">06</span>
+<span lang="zh-CN">全部论文</span> <span class="filter-count">07</span>
 </button>
 <button data-filter="generation" aria-pressed="false">
-<span lang="en">Image Generation &amp; Editing</span>
-<span lang="zh-CN">图像生成与编辑</span> <span class="filter-count">02</span>
+<span lang="en">Image &amp; 3D Generation and Editing</span>
+<span lang="zh-CN">图像与三维生成及编辑</span> <span class="filter-count">03</span>
 </button>
 <button data-filter="clustering" aria-pressed="false">
 <span lang="en">Multi-view learning</span>
@@ -310,6 +316,17 @@
 <p id="filter-status" class="sr-only" aria-live="polite">
 </p>
 <div class="publications">
+<article class="paper" data-category="generation">
+<a class="paper-figure" href="assets/papers/pace3d.png" target="_blank" rel="noopener" aria-label="Pace3D framework, Figure 2 — open full-size image">
+<img src="assets/papers/pace3d-thumb.webp" alt="Pace3D framework, Figure 2 — sparse structural editing and SLat feature editing" width="640" height="221" loading="lazy">
+</a>
+<div class="paper-content">
+<h3><a href="https://openreview.net/forum?id=MJSfLMaLEu">Pace3D: Controlling Structural Progress in 3D Editing</a></h3>
+<p class="authors"><strong><a href="https://openreview.net/profile?id=~Xinyu_Pu1">Xinyu Pu</a></strong>, <a href="https://openreview.net/profile?id=~Hongsong_Wang2">Hongsong Wang</a>, <a href="https://openreview.net/profile?id=~Zechao_Li1">Zechao Li</a>, <a href="https://openreview.net/profile?id=~Guo-Sen_Xie2">Guo-Sen Xie</a>, <a href="https://openreview.net/profile?id=~Jie_Gui1">Jie Gui</a>, <a href="https://openreview.net/profile?id=~Pan_Zhou3">Pan Zhou</a></p>
+<p class="publication-venue"><strong class="venue-badge venue-badge--iclr">ICLR 2027</strong><span class="venue-divider" aria-hidden="true">|</span><em>International Conference on Learning Representations</em><span class="venue-ranks"><span class="venue-rank venue-rank--ccf" title="China Computer Federation: Class A">CCF-A</span><span class="venue-rank venue-rank--core" title="ICORE 2026: A-star">CORE-A*</span></span></p>
+<div class="paper-actions"><em>coming soon.</em></div>
+</div>
+</article>
 <article class="paper" data-category="generation">
 <a class="paper-figure" href="assets/papers/moredrag-poster.png" target="_blank" rel="noopener" aria-label="MoRe-Drag — NeurIPS 2026 poster — open full-size image">
 <img src="assets/papers/moredrag-poster-thumb.jpg" alt="MoRe-Drag — NeurIPS 2026 poster" width="640" height="311" loading="lazy">

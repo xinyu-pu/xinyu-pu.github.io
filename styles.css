@@ -151,11 +151,14 @@ html[data-theme=dark] .venue-badge--tcss{--venue-bg:#2e3e33;--venue-ink:#afd2b6}
 .paper h3 a{color:#253547}.paper h3 a:hover{color:var(--link)}
 .authors,.paper h3+.authors{font-size:12px;line-height:1.45;color:#718090;margin-top:2px}
 .authors strong{font-weight:650;color:var(--link);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+.authors a{color:inherit}
+.authors a:hover{color:var(--link)}
 .publication-venue{font-size:12px;line-height:1.45;margin-top:2px;gap:0 6px}
 .publication-venue em{font-style:normal;color:var(--link)}
 .publication-venue .venue-badge{padding:2px 7px;font-size:10px}
 .venue-rank{font-size:9px;min-height:15px;padding:0 4px;font-weight:500}
 .paper-actions{margin-top:2px;gap:2px 0}
+.paper-actions>em{font-size:13px;color:var(--muted)}
 .paper-action{font-size:11.2px;line-height:1.25;min-height:20px;padding:2px 0;font-weight:500;letter-spacing:0;color:#7b8997;gap:3px}
 .paper-action-icon{width:10px;height:10px;flex-basis:10px;opacity:.72;color:currentColor}
 .arxiv-icon{font-family:'Academicons';font-size:10px;line-height:1;font-weight:400;font-style:normal}
